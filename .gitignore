@@ -48,6 +48,7 @@ cog-2025-papers/
 *.bbl
 *.pdf
 *.png
+!docs/*.png
 *.jpeg
 task.md
 GAME_FORMAT.md
